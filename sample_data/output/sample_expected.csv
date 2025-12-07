@@ -1,0 +1,8 @@
+id,name,email,age,city,signup_date,processed_at,source_file
+1,John Doe,john@example.com,28,New York,2024-01-15,2024-12-07T10:30:00.000000,sample.csv
+2,Jane Smith,jane@example.com,34,Los Angeles,2024-01-16,2024-12-07T10:30:00.000000,sample.csv
+3,Bob Johnson,bob@example.com,45,Chicago,2024-01-17,2024-12-07T10:30:00.000000,sample.csv
+4,Alice Williams,alice@example.com,,Boston,2024-01-18,2024-12-07T10:30:00.000000,sample.csv
+5,Charlie Brown,,29,Seattle,2024-01-19,2024-12-07T10:30:00.000000,sample.csv
+7,David Lee,david@example.com,31,San Francisco,2024-01-20,2024-12-07T10:30:00.000000,sample.csv
+8,Emma Davis,emma@example.com,,Austin,2024-01-21,2024-12-07T10:30:00.000000,sample.csv

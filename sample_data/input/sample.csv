@@ -1,0 +1,9 @@
+id,name,email,age,city,signup_date
+1,John Doe,john@example.com,28,New York,2024-01-15
+2,Jane Smith,jane@example.com,34,Los Angeles,2024-01-16
+3,  Bob Johnson  ,bob@example.com,  45  ,  Chicago  ,2024-01-17
+4,Alice Williams,alice@example.com,null,Boston,2024-01-18
+5,Charlie Brown,,29,Seattle,2024-01-19
+6,,,,,
+7,David Lee,david@example.com,31,San Francisco,2024-01-20
+8,Emma Davis,emma@example.com,N/A,Austin,2024-01-21

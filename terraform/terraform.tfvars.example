@@ -1,0 +1,8 @@
+# Copy this file to terraform.tfvars and adjust values as needed
+
+aws_region           = "us-east-1"
+project_name         = "etl-pipeline"
+environment          = "dev"
+lambda_timeout       = 300
+lambda_memory_size   = 512
+enable_s3_versioning = true
